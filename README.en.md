@@ -60,3 +60,7 @@ Want to change something? The rules are in [AGENTS.md](AGENTS.md). The three lan
 ```powershell
 node scripts/check.mjs
 ```
+
+## Licence
+
+[MIT](LICENSE): use it, change it and share it, just keep the copyright notice. Linked sites, videos and repositories have their own terms.

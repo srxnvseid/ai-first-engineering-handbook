@@ -60,3 +60,7 @@ Dəyişiklik etmək istəyirsiniz? Qaydalar [AGENTS.md](AGENTS.md) faylındadır
 ```powershell
 node scripts/check.mjs
 ```
+
+## Lisenziya
+
+[MIT](LICENSE): istifadə edin, dəyişin, paylaşın, yalnız müəllif qeydini saxlayın. Linklərdəki saytların, videoların və repoların öz şərtləri var.
