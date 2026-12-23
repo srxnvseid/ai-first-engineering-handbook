@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" role="img" aria-label="P2P и SFU" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans', Arial, sans-serif">
+<title>P2P и SFU</title>
+<defs></defs>
+<rect width="960" height="410" rx="16" fill="#FBF8F3"/>
+<rect x="24" y="24" width="444" height="362" rx="14" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="48" y="62" font-size="21" fill="#2F6B57" font-weight="600">P2P: напрямую</text>
+<path d="M134 122 L358 122" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 122 L134 250" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 122 L358 250" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358 122 L134 250" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358 122 L358 250" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M134 250 L358 250" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="134" cy="122" r="27" fill="#DFECE6" stroke="#2F6B57" stroke-width="2.2"/>
+<g transform="translate(120 108) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<circle cx="358" cy="122" r="27" fill="#DFECE6" stroke="#2F6B57" stroke-width="2.2"/>
+<g transform="translate(344 108) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<circle cx="134" cy="250" r="27" fill="#DFECE6" stroke="#2F6B57" stroke-width="2.2"/>
+<g transform="translate(120 236) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<circle cx="358" cy="250" r="27" fill="#DFECE6" stroke="#2F6B57" stroke-width="2.2"/>
+<g transform="translate(344 236) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<text x="48" y="316" font-size="16" fill="#26211B">Каждый шлёт видео каждому. Отлично для 2;</text>
+<text x="48" y="337.12" font-size="16" fill="#26211B">если больше 4 — телефоны греются.</text>
+<rect x="492" y="24" width="444" height="362" rx="14" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="516" y="62" font-size="21" fill="#B4532A" font-weight="600">SFU: раздаёт сервер</text>
+<path d="M602 122 L714 186" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M826 122 L714 186" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M602 250 L714 186" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M826 250 L714 186" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="714" cy="186" r="36" fill="#F7E4DA" stroke="#B4532A" stroke-width="2.5"/>
+<g transform="translate(697 169) scale(1.41667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/><path d="M7.5 7.5h.01M7.5 16.5h.01"/></g>
+<circle cx="602" cy="122" r="27" fill="#F7E4DA" stroke="#B4532A" stroke-width="2.2"/>
+<g transform="translate(588 108) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<circle cx="826" cy="122" r="27" fill="#F7E4DA" stroke="#B4532A" stroke-width="2.2"/>
+<g transform="translate(812 108) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<circle cx="602" cy="250" r="27" fill="#F7E4DA" stroke="#B4532A" stroke-width="2.2"/>
+<g transform="translate(588 236) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<circle cx="826" cy="250" r="27" fill="#F7E4DA" stroke="#B4532A" stroke-width="2.2"/>
+<g transform="translate(812 236) scale(1.16667)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="M15.500 11l6-3.500v9l-6-3.500"/></g>
+<text x="516" y="316" font-size="16" fill="#26211B">Каждый шлёт один раз, сервер раздаёт. Для групп</text>
+<text x="516" y="337.12" font-size="16" fill="#26211B">и голосового ИИ.</text>
+</svg>

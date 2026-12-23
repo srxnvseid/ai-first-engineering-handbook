@@ -1,87 +1,62 @@
-# 🏛️ The Distributed Systems & Architecture Handbook
+**Azərbaycanca** · [English](README.en.md) · [Русский](README.ru.md)
 
-> **A comprehensive system design reference manual and structured AI implementation framework for engineering resilient, secure, and scalable production systems.**
+# AI-First Mühəndislik Kitabı
 
----
+**AI ilə proqram quran insanlar üçün sistem dizaynı, AI sistemləri, xidmətlər və qiymətlər, hazır promptlar və iş axınları. Sadə dildə, üç dildə.**
 
-## 📖 About The Handbook
+![Kitabın xəritəsi](assets/hero.az.svg)
 
-Modern AI code generation tools allow software engineers to scaffold full-stack applications at unprecedented speeds. However, generating functional code does not guarantee architectural correctness. Distributed systems require deep adherence to fundamental computer science principles: consensus mechanisms, data consistency models, memory boundaries, and fault-tolerant topologies.
+139 dərs · 234 termin · 10 hazır iş axını · 30 skill · 5 hazır arxitektura · hər dərsdə AI üçün **Audit → Plan → Test** promptu
 
-This repository serves as a **dual-purpose architectural asset**:
+## 3 addımda başlayın
 
-1. **A Reference Handbook:** An in-depth curriculum explaining the theoretical mechanics, mathematical trade-offs, and failure modes across 10 core domains of distributed computing.
-2. **An Implementation Engine:** A standardized, production-grade 3-stage prompting framework (**Audit ➔ Plan ➔ Test**) placed inside every concept folder, enabling engineers to systematically evaluate, design, and verify their implementations using AI coding assistants.
+1. [Buradan başlayın](az/00-start-here/README.md): sizə hansı bölmənin lazım olduğunu 2 dəqiqəyə tapın.
+2. Bir dərs açın, sonundakı promptu öz layihənizdə işlədin.
+3. [AI-ı bu kitabla öyrədin](az/00-start-here/train-your-ai.md) ki, hər dəfə eyni şeyi izah etməyəsiniz.
 
----
+## İçindəkilər
 
-## ⚖️ Why Architectural Rigor Matters
+### Öyrən
 
-When software is written without explicit architectural constraints, systems suffer from predictable distributed failure modes:
+| | Bölmə | Nə var |
+| --- | --- | --- |
+| 00 | [Buradan başlayın](az/00-start-here/README.md) | [12 həftəlik yol](az/00-start-here/learning-path.md) · [AI-ı öyrədin](az/00-start-here/train-your-ai.md) · [Lüğət](az/00-start-here/glossary.md) |
+| 01 | [Sistem dizaynı](az/01-system-design/README.md) | 10 sahədə 110 dərs: trafik, etibarlılıq, baza, yayım, təhlükəsizlik... |
+| 02 | [Arxitektura](az/02-architecture/README.md) | Sistemli düşüncə, stack seçimi, [5 hazır nümunə](az/02-architecture/reference-architectures.md) |
+| 03 | [AI sistemləri](az/03-ai-systems/README.md) | Tokenlər, RAG, agentlər, MCP, yoxlama, inyeksiya, xərc |
 
-* **State Boundary Violations:** Process-local memory allocations for session storage, rate limiting, and caching that fail across multi-node clusters and ephemeral serverless environments.
-* **Concurrency & Race Conditions:** Time-of-Check to Time-of-Use (TOCTOU) race conditions, uncoordinated read-modify-write patterns, and missing distributed locks that cause data corruption.
-* **Cascading Systemic Failures:** Unbounded synchronous network calls without deadline propagation, circuit breakers, or exponential backoff that trigger platform-wide domino outages.
-* **Resource Exhaustion:** Unpooled database connections, missing composite indexes, and unconstrained goroutines/event-loop lag that saturate hardware under nominal load increases.
-* **Zero-Trust & Perimeter Gaps:** Unchecked server-side request parameters, unparameterized query constructs, unrotated credentials, and broken tenant isolation boundaries.
+### Qur
 
-This handbook establishes the necessary architectural constraints, mathematical models, and verification protocols required to prevent these failures before deploying to production.
+| | Bölmə | Nə var |
+| --- | --- | --- |
+| 04 | [Xidmətlər və qiymətlər](az/04-services/README.md) | [Hostinq](az/04-services/hosting.md) · [Domen](az/04-services/connect-domain.md) · [Pulsuz domen](az/04-services/free-domains.md) · [R2](az/04-services/cloudflare-r2.md) · [E-poçt, SMS](az/04-services/email-sms-whatsapp.md) · [OpenRouter](az/04-services/openrouter.md) · [Hugging Face](az/04-services/huggingface-space.md) · [Video zəng](az/04-services/video-calls-and-streaming.md) |
+| 05 | [Google Cloud](az/05-google-cloud/README.md) | Ən lazımlı 20 API, AI Studio, Vertex AI, Cloud Run |
+| 11 | [Dizayn](az/11-design/README.md) | İlham saytları, komponentlər, DESIGN.md, [three.js](az/11-design/threejs-components.md) |
 
----
+### AI ilə işlə
 
-## 📚 Curriculum & System Design Domains
+| | Bölmə | Nə var |
+| --- | --- | --- |
+| 06 | [Kod alətləri](az/06-ai-coding-tools/README.md) | Claude Code, Codex, Cursor, Copilot, Gemini · [peşəkar vərdişlər](az/06-ai-coding-tools/pro-practices.md) |
+| 07 | [Skill-lər və iş axınları](az/07-skills-and-workflows/README.md) | Ən faydalı 30 skill, [10 iş axını](az/07-skills-and-workflows/workflows.md) |
+| 08 | [AI yaddaşı](az/08-ai-vault/README.md) | Bütün modellərin sizi tanıması üçün bir qovluq |
+| 09 | [Avtomatlaşdırma](az/09-automation/README.md) | [n8n](az/09-automation/n8n.md) · [Zapier](az/09-automation/zapier.md) · 13 resept |
+| 10 | [Marketinq və media](az/10-marketing-media/README.md) | [Tam kampaniya](az/10-marketing-media/campaign-walkthrough.md) · [motion video](az/10-marketing-media/motion-video.md) · [səs](az/10-marketing-media/voice-and-music.md) |
+| 12 | [Açıq mənbə](az/12-open-source/README.md) | 90-dan çox seçilmiş repo, öyrənmə saytları, [pulsuz datasetlər](az/12-open-source/datasets.md) |
 
-The handbook is structured into **10 core engineering domains** covering over **100 fundamental concepts**:
-
-| # | Domain | Core Focus | Concepts Covered |
-| --- | --- | --- | --- |
-| **01** | **Traffic & Scalability** | Managing high-throughput ingestion, perimeter routing, and caching hierarchies. | Rate Limiting, Multi-Tier Caching, Load Balancing, Reverse Proxies, API Gateways, CDN, Edge Caching, Cache Invalidation, Autoscaling, Horizontal/Vertical Scaling, Backpressure. |
-| **02** | **Reliability & Resilience** | Fault containment, automated recovery mechanisms, and business continuity. | Circuit Breakers, Timeouts, Retries, Exponential Backoff, Idempotency, Health Checks, Liveness/Readiness Probes, Failover, Disaster Recovery, Backups, Chaos Engineering, Multi-Region. |
-| **03** | **Messaging & Async Architecture** | Asynchronous service decoupling, event distribution, and stream processing. | Message Queues, Pub/Sub, Event-Driven Architecture, Distributed Transactions, Saga Pattern, Dead Letter Queues, Webhooks, WebSockets, Long Polling, Server-Sent Events (SSE), Cron Jobs. |
-| **04** | **Concurrency & Memory** | Thread-safety, synchronization primitives, race elimination, and memory lifecycles. | Race Conditions, Deadlocks, Thread Safety, Memory Leaks, Garbage Collection, Optimistic Locking, Pessimistic Locking, Distributed Locks, Leader Election. |
-| **05** | **Databases & Data** | Storage engine optimization, transaction isolation, replication, and migration protocols. | Database Indexing, Query Optimization, Connection Pooling, Read Replicas, Sharding, Partitioning, Replication, CAP Theorem, Eventual Consistency, Database Migrations, Schema Versioning. |
-| **06** | **Deployment & CI/CD** | Immutable infrastructure, container hardening, and progressive delivery pipelines. | CI/CD Pipelines, Docker Hardening, Kubernetes Governance, Service Discovery, Feature Flags, Blue-Green Deployments, Canary Releases, Rolling Deployments, Rollbacks, Infrastructure-as-Code, Terraform, Helm Charts, Build Caching, Dependency Hell. |
-| **07** | **Observability & Operations** | Full-system telemetry, distributed trace correlation, error budgeting, and SRE operations. | Monitoring (Golden Signals), Structured Logging, Distributed Tracing (OTel), Metrics & Cardinality, Alerting & Multi-Burn Rates, SLOs, SLIs, Error Budgets, Full Observability, Incident Management, On-Call, Blameless Postmortems. |
-| **08** | **Security** | Defense-in-depth, cryptographic identity, perimeter firewalls, and data protection. | SQL Injection (SQLi), XSS, SSRF, CSRF, Secrets Management, IAM / Least Privilege, OAuth 2.0 / OIDC, JWT Rotation, TLS 1.3, Encryption at Rest, Encryption in Transit (mTLS), WAF, DDoS Protection, CORS. |
-| **09** | **Networking & Protocols** | Transport protocol optimization, low-latency RPCs, and network partition mitigation. | DNS Resolution, TCP vs UDP, HTTP/2 & HTTP/3 (QUIC), gRPC & Protobuf, Network Partitions, Clock Skew (HLC/NTP), Latency Reduction, Throughput Optimization, P99 Tail Latency, Hedged Requests, API & Semantic Versioning. |
-| **10** | **Cost & Serverless** | Cloud unit economics, cold-start mitigation, and serverless runtime constraints. | Cloud Cost Optimization, Serverless Cold Starts (SnapStart/Tree-shaking), Serverless Hard Limits Mitigation. |
-
----
-
-## 🤖 The 3-Stage Implementation Framework
-
-Every concept directory contains a dedicated `prompt/master-prompt.md` file designed around a rigorous **Audit ➔ Plan ➔ Test** engineering cycle. This structured sequence forces AI models to analyze constraints before generating solutions:
+## AI agentinizə verin
 
 ```text
-┌────────────────────────────────────────┐
-│             PHASE 1: AUDIT             │
-│  (Static Analysis & Vulnerability Run) │
-└───────────────────┬────────────────────┘
-                    │
-                    ▼
-┌────────────────────────────────────────┐
-│             PHASE 2: PLAN              │
-│    (Architecture & State Design)       │
-└───────────────────┬────────────────────┘
-                    │
-                    ▼
-┌────────────────────────────────────────┐
-│             PHASE 3: TEST              │
-│   (Chaos, Concurrency & Benchmarking)  │
-└────────────────────────────────────────┘
-
+Bu repo-nun AGENTS.md faylını oxu. Sonra layihəmi yoxla: [layihənin yolu].
+Ən riskli 3 mövzunu tap, hər biri üçün uyğun dərsi aç və düzəliş planını göstər. Heç nəyi dəyişmə.
 ```
 
-* **Phase 1: Audit** — Identifies non-obvious failure modes, race conditions, memory leaks, missing boundary timeouts, or unparameterized queries in existing code.
-* **Phase 2: Plan** — Generates formal architecture blueprints, state machine diagrams, non-blocking algorithms, and integration interfaces conforming to Google SRE and enterprise security standards.
-* **Phase 3: Test** — Produces automated integration test suites, load-generation scenarios (e.g., k6), network-partition simulations, and chaos-engineering test cases.
+## Məlumat nə qədər təzədir?
 
----
+Qiymətlər, limitlər və repo məlumatı **23 dekabr 2026**-da rəsmi səhifələrdən yoxlanılıb. Bunlar tez dəyişir: ödəniş etməzdən əvvəl xidmətin öz səhifəsinə baxın. Səhv tapsanız, issue açın.
 
-## 🛠️ Using The Handbook & Prompts
+Dəyişiklik etmək istəyirsiniz? Qaydalar [AGENTS.md](AGENTS.md) faylındadır. Üç dil həmişə eyni qalmalıdır:
 
-1. **Study the Theory:** Open any concept folder to review its architectural documentation, mental models, algorithmic trade-offs, and failure scenarios.
-2. **Retrieve the Master Prompt:** Navigate to the `prompt/` directory within that concept and open `master-prompt.md`.
-3. **Inject Application Context:** Fill in the target parameters (e.g., runtime language, database driver, traffic volume, or target source code).
-4. **Execute in Your AI Development Environment:** Submit the prompt into your AI assistant (Cursor, Claude Code, Windsurf, Copilot, ChatGPT).
-5. **Review in Sequence:** Evaluate the generated **Audit Findings** first to validate identified gaps before directing the assistant to output the **Implementation Plan** and **Verification Test Suite**.
+```powershell
+node scripts/check.mjs
+```

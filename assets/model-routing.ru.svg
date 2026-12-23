@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Маршрутизация: модель под задачу" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans', Arial, sans-serif">
+<title>Маршрутизация: модель под задачу</title>
+<defs><marker id="a26211B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#26211B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a2F5D8A" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#2F5D8A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a2F6B57" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#2F6B57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="aB4532A" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="960" height="420" rx="16" fill="#FBF8F3"/>
+<rect x="30" y="150" width="170" height="92" rx="10" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="115" y="189.44" font-size="20" fill="#26211B" font-weight="600" text-anchor="middle">Запрос</text>
+<text x="115" y="215.64" font-size="16" fill="#6B6156" text-anchor="middle">от пользователя</text>
+<rect x="254" y="136" width="190" height="120" rx="10" fill="#F1E9DC" stroke="#26211B" stroke-width="1.5"/>
+<text x="349" y="189.115" font-size="19" fill="#26211B" font-weight="600" text-anchor="middle">Маршрутизатор</text>
+<text x="349" y="215.015" font-size="16" fill="#6B6156" text-anchor="middle">насколько трудно?</text>
+<path d="M204 196 L248 196" fill="none" stroke="#26211B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a26211B)"/>
+<rect x="520" y="30" width="300" height="92" rx="12" fill="#DFECE6" stroke="#2F6B57" stroke-width="1.5"/>
+<text x="538" y="64" font-size="19" fill="#26211B" font-weight="600">Маленькая модель</text>
+<text x="538" y="88" font-size="16" fill="#6B6156">классификация, резюме</text>
+<text x="838" y="74" font-size="24" fill="#2F6B57" font-weight="600">$0.10</text>
+<text x="838" y="96" font-size="14" fill="#6B6156">1M вход</text>
+<path d="M448 196 L484 196 L484 76 L514 76" fill="none" stroke="#2F6B57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2F6B57)"/>
+<rect x="520" y="150" width="300" height="92" rx="12" fill="#DEE8F2" stroke="#2F5D8A" stroke-width="1.5"/>
+<text x="538" y="184" font-size="19" fill="#26211B" font-weight="600">Средняя модель</text>
+<text x="538" y="208" font-size="16" fill="#6B6156">код, ответы клиентам</text>
+<text x="838" y="194" font-size="24" fill="#2F5D8A" font-weight="600">$2</text>
+<text x="838" y="216" font-size="14" fill="#6B6156">1M вход</text>
+<path d="M448 196 L484 196 L484 196 L514 196" fill="none" stroke="#2F5D8A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2F5D8A)"/>
+<rect x="520" y="270" width="300" height="92" rx="12" fill="#F7E4DA" stroke="#B4532A" stroke-width="1.5"/>
+<text x="538" y="304" font-size="19" fill="#26211B" font-weight="600">Сильная модель</text>
+<text x="538" y="328" font-size="16" fill="#6B6156">сложный план, долгий агент</text>
+<text x="838" y="314" font-size="24" fill="#B4532A" font-weight="600">$4</text>
+<text x="838" y="336" font-size="14" fill="#6B6156">1M вход</text>
+<path d="M448 196 L484 196 L484 316 L514 316" fill="none" stroke="#B4532A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aB4532A)"/>
+<path d="M670 266 L670 246" fill="none" stroke="#B4532A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#aB4532A)"/>
+<path d="M670 146 L670 126" fill="none" stroke="#2F5D8A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a2F5D8A)"/>
+<text x="30" y="300" font-size="16" fill="#6B6156">Пунктир: если модель не отвечает, берём запасную.</text>
+<text x="30" y="396" font-size="15" fill="#6B6156">Цены: Claude Haiku 5.5, Sonnet 5.6, Opus 5.6 за 1 млн входных токенов, 23.12.2026</text>
+</svg>

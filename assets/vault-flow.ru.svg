@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-label="Одна память, много инструментов" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans', Arial, sans-serif">
+<title>Одна память, много инструментов</title>
+<defs><marker id="a2F5D8A" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#2F5D8A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a2F6B57" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#2F6B57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a6B6156" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#6B6156" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="aB4532A" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#B4532A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="960" height="430" rx="16" fill="#FBF8F3"/>
+<rect x="330" y="36" width="300" height="330" rx="14" fill="#fff" stroke="#26211B" stroke-width="2.2"/>
+<g transform="translate(349 57) scale(1.41667)" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5c0-.8.7-1.5 1.5-1.5H9l2 2.5h8.5c.8 0 1.5.7 1.5 1.5V18c0 .8-.7 1.5-1.5 1.5h-15C3.7 19.500 3 18.800 3 18z"/></g>
+<text x="394" y="81" font-size="21" fill="#26211B" font-weight="600">Ваше хранилище</text>
+<rect x="350" y="118" width="260" height="52" rx="8" fill="#F1E9DC" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="364" y="140" font-size="16" fill="#26211B" font-weight="600">AGENTS.md</text>
+<text x="364" y="160" font-size="15" fill="#6B6156">кто я, как работаем</text>
+<rect x="350" y="178" width="260" height="52" rx="8" fill="#F1E9DC" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="364" y="200" font-size="16" fill="#26211B" font-weight="600">10-Now</text>
+<text x="364" y="220" font-size="15" fill="#6B6156">где остановились</text>
+<rect x="350" y="238" width="260" height="52" rx="8" fill="#F1E9DC" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="364" y="260" font-size="16" fill="#26211B" font-weight="600">20-Projects</text>
+<text x="364" y="280" font-size="15" fill="#6B6156">решения и причины</text>
+<rect x="350" y="298" width="260" height="52" rx="8" fill="#F1E9DC" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="364" y="320" font-size="16" fill="#26211B" font-weight="600">skills</text>
+<text x="364" y="340" font-size="15" fill="#6B6156">повторяемые работы</text>
+<rect x="34" y="66" width="204" height="64" rx="10" fill="#fff" stroke="#B4532A" stroke-width="1.5"/>
+<text x="136" y="103.85" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">Claude Code</text>
+<path d="M326 88 L244 88" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#aB4532A)"/>
+<path d="M244 110 L326 110" fill="none" stroke="#B4532A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#aB4532A)"/>
+<rect x="34" y="160" width="204" height="64" rx="10" fill="#fff" stroke="#2F6B57" stroke-width="1.5"/>
+<text x="136" y="197.85" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">Codex, ChatGPT</text>
+<path d="M326 182 L244 182" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2F6B57)"/>
+<path d="M244 204 L326 204" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#a2F6B57)"/>
+<rect x="34" y="254" width="204" height="64" rx="10" fill="#fff" stroke="#2F5D8A" stroke-width="1.5"/>
+<text x="136" y="291.85" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">Gemini, Cursor</text>
+<path d="M326 276 L244 276" fill="none" stroke="#2F5D8A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2F5D8A)"/>
+<path d="M244 298 L326 298" fill="none" stroke="#2F5D8A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#a2F5D8A)"/>
+<text x="285" y="64" font-size="15" fill="#6B6156" text-anchor="middle">читает</text>
+<text x="285" y="330" font-size="15" fill="#6B6156" text-anchor="middle">пишет</text>
+<rect x="724" y="66" width="204" height="92" rx="10" fill="#DFECE6" stroke="#2F6B57" stroke-width="1.5"/>
+<text x="826" y="95.55" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">Вы</text>
+<text x="826" y="120.2" font-size="15" fill="#6B6156" text-anchor="middle">читаете, правите,</text>
+<text x="826" y="140" font-size="15" fill="#6B6156" text-anchor="middle">одобряете</text>
+<path d="M718 112 L636 112" fill="none" stroke="#2F6B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2F6B57)"/>
+<rect x="724" y="196" width="204" height="92" rx="10" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<text x="826" y="225.55" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">git</text>
+<text x="826" y="250.2" font-size="15" fill="#6B6156" text-anchor="middle">коммит в день, версии</text>
+<text x="826" y="270" font-size="15" fill="#6B6156" text-anchor="middle">не теряются</text>
+<path d="M636 242 L718 242" fill="none" stroke="#6B6156" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a6B6156)"/>
+<g transform="translate(739 323) scale(1.08333)" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3"/></g>
+<text x="774" y="330" font-size="15" fill="#B4532A" font-weight="600">Никаких паролей и</text>
+<text x="774" y="349.8" font-size="15" fill="#B4532A" font-weight="600">ключей</text>
+<text x="480" y="404" font-size="18" fill="#6B6156" text-anchor="middle">Инструмент меняется, память остаётся.</text>
+</svg>

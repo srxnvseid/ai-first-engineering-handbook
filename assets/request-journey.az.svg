@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="Bir sorğunun yolu" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans', Arial, sans-serif">
+<title>Bir sorğunun yolu</title>
+<defs><marker id="a26211B" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#26211B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="a2F6B57" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5 8.5 5 1 8.5" fill="none" stroke="#2F6B57" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="960" height="440" rx="16" fill="#FBF8F3"/>
+<text x="34" y="48" font-size="24" fill="#26211B" font-weight="600">Bir klik, 300 millisaniyə</text>
+<rect x="30" y="84" width="158" height="128" rx="12" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<g transform="translate(94 97) scale(1.25)" fill="none" stroke="#26211B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></g>
+<text x="109" y="154" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">İstifadəçi</text>
+<text x="109" y="176" font-size="15" fill="#6B6156" text-anchor="middle">klik</text>
+<path d="M192 148 L211.5 148" fill="none" stroke="#26211B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a26211B)"/>
+<rect x="215.5" y="84" width="158" height="128" rx="12" fill="#DEE8F2" stroke="#2F5D8A" stroke-width="1.5"/>
+<g transform="translate(279.5 97) scale(1.25)" fill="none" stroke="#2F5D8A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.500 6 3.500 9s-.500 6-3.500 9c-3-3-3.500-6-3.500-9S9 6 12 3z"/></g>
+<text x="294.5" y="154" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">DNS</text>
+<text x="294.5" y="176" font-size="15" fill="#6B6156" text-anchor="middle">ünvanı tapır</text>
+<path d="M377.5 148 L397 148" fill="none" stroke="#26211B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a26211B)"/>
+<rect x="401" y="84" width="158" height="128" rx="12" fill="#DEE8F2" stroke="#2F5D8A" stroke-width="1.5"/>
+<g transform="translate(465 97) scale(1.25)" fill="none" stroke="#2F5D8A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.500 5 13.500h6l-1 8 8-11h-6z"/></g>
+<text x="480" y="154" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">CDN</text>
+<text x="480" y="176" font-size="15" fill="#6B6156" text-anchor="middle">şəkil, CSS yaxından</text>
+<path d="M563 148 L582.5 148" fill="none" stroke="#26211B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a26211B)"/>
+<rect x="586.5" y="84" width="158" height="128" rx="12" fill="#F7E4DA" stroke="#B4532A" stroke-width="1.5"/>
+<g transform="translate(650.5 97) scale(1.25)" fill="none" stroke="#B4532A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3"/></g>
+<text x="665.5" y="154" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">WAF</text>
+<text x="665.5" y="176" font-size="15" fill="#6B6156" text-anchor="middle">hücumu kəsir</text>
+<path d="M748.5 148 L768 148" fill="none" stroke="#26211B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a26211B)"/>
+<rect x="772" y="84" width="158" height="128" rx="12" fill="#DFECE6" stroke="#2F6B57" stroke-width="1.5"/>
+<g transform="translate(836 97) scale(1.25)" fill="none" stroke="#2F6B57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/><path d="M7.5 7.5h.01M7.5 16.5h.01"/></g>
+<text x="851" y="154" font-size="18" fill="#26211B" font-weight="600" text-anchor="middle">Server</text>
+<text x="851" y="176" font-size="15" fill="#6B6156" text-anchor="middle">kim? icazəsi varmı?</text>
+<rect x="772" y="262" width="158" height="106" rx="12" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<g transform="translate(788 278) scale(1.16667)" fill="none" stroke="#2F6B57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.500 5 13.500h6l-1 8 8-11h-6z"/></g>
+<text x="824" y="298" font-size="18" fill="#26211B" font-weight="600">Keş</text>
+<text x="788" y="326" font-size="15" fill="#6B6156">əvvəl buraya baxır</text>
+<rect x="586.5" y="262" width="158" height="106" rx="12" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<g transform="translate(602.5 278) scale(1.16667)" fill="none" stroke="#2F6B57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></g>
+<text x="638.5" y="298" font-size="18" fill="#26211B" font-weight="600">Baza</text>
+<text x="602.5" y="326" font-size="15" fill="#6B6156">yoxdursa, buraya</text>
+<rect x="401" y="262" width="158" height="106" rx="12" fill="#fff" stroke="#D9CFC1" stroke-width="1.5"/>
+<g transform="translate(417 278) scale(1.16667)" fill="none" stroke="#2F6B57" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.300l3.500 2"/></g>
+<text x="453" y="298" font-size="18" fill="#26211B" font-weight="600">Növbə</text>
+<text x="417" y="326" font-size="15" fill="#6B6156">e-poçt, şəkil: sonra</text>
+<path d="M851 216 L851 256" fill="none" stroke="#2F6B57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2F6B57)"/>
+<path d="M768 314 L750 314" fill="none" stroke="#2F6B57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2F6B57)"/>
+<path d="M800 216 L800 238 L480 238 L480 256" fill="none" stroke="#2F6B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#a2F6B57)"/>
+<text x="34" y="292" font-size="17" fill="#26211B">Hər dayanacaq həm gecikmə, həm də</text>
+<text x="34" y="314.44" font-size="17" fill="#26211B">sına biləcək yerdir. Vaxt limiti və ehtiyat</text>
+<text x="34" y="336.88" font-size="17" fill="#26211B">yol qoyun.</text>
+<text x="34" y="414" font-size="17" fill="#6B6156">Ən ucuz sorğu bazaya çatmayan sorğudur.</text>
+</svg>

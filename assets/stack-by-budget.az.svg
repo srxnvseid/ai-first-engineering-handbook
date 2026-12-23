@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 456" role="img" aria-label="Büdcəyə görə stack" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans', Arial, sans-serif">
+<title>Büdcəyə görə stack</title>
+<defs></defs>
+<rect width="960" height="456" rx="16" fill="#FBF8F3"/>
+<rect x="30" y="200" width="214" height="200" rx="12" fill="#DFECE6" stroke="#2F6B57" stroke-width="1.5"/>
+<text x="48" y="238" font-size="28" fill="#2F6B57" font-weight="600">$0</text>
+<text x="48" y="264" font-size="16" fill="#26211B" font-weight="600">İdeya, ilk 100 nəfər</text>
+<text x="48" y="291.12" font-size="16" fill="#6B6156">Cloudflare Pages</text>
+<text x="48" y="314.12" font-size="16" fill="#6B6156">Supabase Free</text>
+<text x="48" y="337.12" font-size="16" fill="#6B6156">Resend Free</text>
+<text x="48" y="360.12" font-size="16" fill="#6B6156">Sentry, PostHog</text>
+<rect x="259" y="155" width="214" height="245" rx="12" fill="#DEE8F2" stroke="#2F5D8A" stroke-width="1.5"/>
+<text x="277" y="193" font-size="28" fill="#2F5D8A" font-weight="600">$30</text>
+<text x="277" y="219" font-size="16" fill="#26211B" font-weight="600">İlk müştərilər</text>
+<text x="277" y="246.12" font-size="16" fill="#6B6156">+ Workers $5</text>
+<text x="277" y="269.12" font-size="16" fill="#6B6156">+ Supabase Pro $25</text>
+<rect x="488" y="110" width="214" height="290" rx="12" fill="#F7E4DA" stroke="#B4532A" stroke-width="1.5"/>
+<text x="506" y="148" font-size="28" fill="#B4532A" font-weight="600">$99</text>
+<text x="506" y="174" font-size="16" fill="#26211B" font-weight="600">Böyüyən məhsul</text>
+<text x="506" y="201.12" font-size="16" fill="#6B6156">+ Vercel Pro $20</text>
+<text x="506" y="224.12" font-size="16" fill="#6B6156">+ Resend $20</text>
+<text x="506" y="247.12" font-size="16" fill="#6B6156">+ Sentry $29</text>
+<rect x="717" y="65" width="214" height="335" rx="12" fill="#F1E9DC" stroke="#26211B" stroke-width="1.5"/>
+<text x="735" y="103" font-size="28" fill="#26211B" font-weight="600">$105–320</text>
+<text x="735" y="129" font-size="16" fill="#26211B" font-weight="600">AI funksiyası ilə</text>
+<text x="735" y="156.12" font-size="16" fill="#6B6156">+ model $5–220</text>
+<text x="735" y="179.12" font-size="16" fill="#6B6156">+ Langfuse Free</text>
+<text x="30" y="46" font-size="24" fill="#26211B" font-weight="600">Aylıq xərc</text>
+<text x="30" y="74" font-size="17" fill="#6B6156">Növbəti pilləyə yalnız limit dolanda keçin.</text>
+<text x="30" y="434" font-size="16" fill="#6B6156">Domen ayrıca: ildə təxminən $10–15. AI: ayda 10 000 sual.</text>
+</svg>

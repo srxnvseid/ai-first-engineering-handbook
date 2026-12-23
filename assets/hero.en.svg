@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="Map of the handbook: three lines, 13 sections" font-family="'Segoe UI', system-ui, -apple-system, 'Noto Sans', Arial, sans-serif">
+<title>Map of the handbook: three lines, 13 sections</title>
+<defs></defs>
+<rect width="960" height="440" rx="16" fill="#FBF8F3"/>
+<text x="40" y="52" font-size="26" fill="#26211B" font-weight="600">Three lines, 13 stations</text>
+<text x="40" y="80" font-size="17" fill="#6B6156">Get on anywhere. The number is the folder number.</text>
+<path d="M80 160 L790 160" fill="none" stroke="#2F5D8A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 262 L720 262" fill="none" stroke="#B4532A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 364 L870 364" fill="none" stroke="#2F6B57" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 160V364" stroke="#26211B" stroke-width="9" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="160" r="17" fill="#fff" stroke="#26211B" stroke-width="4"/>
+<text x="80" y="165.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">00</text>
+<circle cx="290" cy="160" r="17" fill="#fff" stroke="#2F5D8A" stroke-width="4"/>
+<text x="290" y="165.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">01</text>
+<text x="290" y="202" font-size="16" fill="#26211B" text-anchor="middle">System design</text>
+<circle cx="530" cy="160" r="17" fill="#fff" stroke="#2F5D8A" stroke-width="4"/>
+<text x="530" y="165.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">02</text>
+<text x="530" y="202" font-size="16" fill="#26211B" text-anchor="middle">Architecture</text>
+<circle cx="790" cy="160" r="17" fill="#fff" stroke="#2F5D8A" stroke-width="4"/>
+<text x="790" y="165.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">03</text>
+<text x="790" y="202" font-size="16" fill="#26211B" text-anchor="middle">AI systems</text>
+<circle cx="290" cy="262" r="17" fill="#fff" stroke="#B4532A" stroke-width="4"/>
+<text x="290" y="267.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">04</text>
+<text x="290" y="304" font-size="16" fill="#26211B" text-anchor="middle">Services and prices</text>
+<circle cx="530" cy="262" r="17" fill="#fff" stroke="#B4532A" stroke-width="4"/>
+<text x="530" y="267.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">05</text>
+<text x="530" y="304" font-size="16" fill="#26211B" text-anchor="middle">Google Cloud</text>
+<circle cx="720" cy="262" r="17" fill="#fff" stroke="#B4532A" stroke-width="4"/>
+<text x="720" y="267.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">11</text>
+<text x="720" y="304" font-size="16" fill="#26211B" text-anchor="middle">Design</text>
+<circle cx="190" cy="364" r="17" fill="#fff" stroke="#2F6B57" stroke-width="4"/>
+<text x="190" y="369.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">06</text>
+<text x="190" y="406" font-size="16" fill="#26211B" text-anchor="middle">Coding tools</text>
+<circle cx="330" cy="364" r="17" fill="#fff" stroke="#2F6B57" stroke-width="4"/>
+<text x="330" y="369.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">07</text>
+<text x="330" y="406" font-size="16" fill="#26211B" text-anchor="middle">Skills</text>
+<circle cx="470" cy="364" r="17" fill="#fff" stroke="#2F6B57" stroke-width="4"/>
+<text x="470" y="369.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">08</text>
+<text x="470" y="406" font-size="16" fill="#26211B" text-anchor="middle">AI vault</text>
+<circle cx="610" cy="364" r="17" fill="#fff" stroke="#2F6B57" stroke-width="4"/>
+<text x="610" y="369.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">09</text>
+<text x="610" y="406" font-size="16" fill="#26211B" text-anchor="middle">Automation</text>
+<circle cx="740" cy="364" r="17" fill="#fff" stroke="#2F6B57" stroke-width="4"/>
+<text x="740" y="369.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">10</text>
+<text x="740" y="406" font-size="16" fill="#26211B" text-anchor="middle">Marketing</text>
+<circle cx="870" cy="364" r="17" fill="#fff" stroke="#2F6B57" stroke-width="4"/>
+<text x="870" y="369.5" font-size="15" fill="#26211B" font-weight="600" text-anchor="middle">12</text>
+<text x="870" y="406" font-size="16" fill="#26211B" text-anchor="middle">Open source</text>
+<text x="104" y="137" font-size="17" fill="#2F5D8A" font-weight="600">Learn</text>
+<text x="104" y="239" font-size="17" fill="#B4532A" font-weight="600">Build</text>
+<text x="104" y="341" font-size="17" fill="#2F6B57" font-weight="600">Work with AI</text>
+</svg>
