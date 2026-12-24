@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="88" alt="AI-First Engineering Handbook logo">
+
 **Azərbaycanca** · [English](README.en.md) · [Русский](README.ru.md)
 
 # AI-First Mühəndislik Kitabı
